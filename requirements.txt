@@ -1,0 +1,8 @@
+torch
+torchvision
+ultralytics
+flask
+opencv-python-headless
+huggingface_hub
+pillow
+numpy
